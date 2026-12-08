@@ -3,7 +3,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 6.72.0" # >= 2 semanas publicado (supply chain, SEC-32); Dependabot sobe
+      version = "~> 6.74.0" # >= 2 semanas publicado (supply chain, SEC-32); Dependabot sobe
     }
   }
 }
